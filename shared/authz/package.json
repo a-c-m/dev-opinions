@@ -33,7 +33,7 @@
     "typecheck": "tsgo --noEmit -p tsconfig.json"
   },
   "dependencies": {
-    "@casl/ability": "7.0.0",
+    "@casl/ability": "7.0.1",
     "@shared/auth": "workspace:*"
   },
   "peerDependencies": {
@@ -49,9 +49,9 @@
     }
   },
   "devDependencies": {
-    "@nestjs/common": "11.1.24",
-    "@nestjs/core": "11.1.24",
-    "@vitest/coverage-v8": "4.1.7",
-    "vitest": "4.1.7"
+    "@nestjs/common": "11.1.28",
+    "@nestjs/core": "11.1.28",
+    "@vitest/coverage-v8": "4.1.10",
+    "vitest": "4.1.10"
   }
 }
