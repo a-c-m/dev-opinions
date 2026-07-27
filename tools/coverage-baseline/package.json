@@ -20,11 +20,11 @@
     "typecheck": "tsgo --noEmit -p tsconfig.json"
   },
   "dependencies": {
-    "picomatch": "4.0.2"
+    "picomatch": "4.0.5"
   },
   "devDependencies": {
     "@types/picomatch": "4.0.3",
-    "@vitest/coverage-v8": "4.1.7",
-    "vitest": "4.1.7"
+    "@vitest/coverage-v8": "4.1.10",
+    "vitest": "4.1.10"
   }
 }
