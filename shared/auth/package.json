@@ -33,10 +33,10 @@
     "typecheck": "tsgo --noEmit -p tsconfig.json"
   },
   "dependencies": {
-    "jose": "6.2.3"
+    "jose": "6.2.8"
   },
   "devDependencies": {
-    "@vitest/coverage-v8": "4.1.7",
-    "vitest": "4.1.7"
+    "@vitest/coverage-v8": "4.1.10",
+    "vitest": "4.1.10"
   }
 }
