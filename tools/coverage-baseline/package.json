@@ -20,7 +20,7 @@
     "typecheck": "tsgo --noEmit -p tsconfig.json"
   },
   "dependencies": {
-    "picomatch": "4.0.2"
+    "picomatch": "4.0.7"
   },
   "devDependencies": {
     "@types/picomatch": "4.0.3",
